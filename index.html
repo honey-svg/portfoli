@@ -9,10 +9,22 @@
 </head>
 
 <body>
+<!-- Hero Banner -->
+<section class="hero reveal fade">
+  <div class="hero-content">
+    <h1>Hi, I'm <span>Aditi Srivastava</span></h1>
+    <p>Frontend & Full‑Stack Web Developer</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn">View My Projects</a>
+      <a href="resume.pdf" class="btn secondary">Download Resume</a>
+    </div>
+  </div>
+</section>
 
-<header>
+<!-- Header -->
+<header class="reveal fade">
   <h1>Aditi Srivastava 👩‍💻</h1>
-  <p>B.Tech CSE | AI & Cloud Enthusiast</p>
+  <p>Frontend & Full‑Stack Web Developer</p>
   <nav>
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
@@ -21,47 +33,122 @@
   </nav>
 </header>
 
-<section id="about">
+<!-- About Me -->
+<section class="about reveal left" id="about">
   <h2>📌 About Me</h2>
   <p>
-    I am a Computer Science student passionate about AI, Cloud Computing, and building real-world projects.
-    Currently focusing on RAG-based applications and placement preparation.
+    I'm <strong>Aditi Srivastava</strong>, a passionate Web Developer focused on
+    creating responsive, visually appealing, and user‑friendly applications.
+    I enjoy turning ideas into interactive digital experiences that solve
+    real‑world problems.
+  </p>
+  <p>
+    Skilled in <strong>HTML, CSS, JavaScript, React.js, Java, Python, GitHub,
+    MySQL, and Vercel</strong>, I continuously explore modern web technologies
+    to build efficient and recruiter‑friendly projects.
+  </p>
+  <p>
+    I am currently seeking opportunities to grow as a developer and contribute
+    to innovative projects where I can apply my skills and creativity.
   </p>
 </section>
 
-<section id="projects">
+<!-- Projects -->
+<section id="projects" class="reveal right">
   <h2>🚀 Projects</h2>
 
-  <div class="project">
-    <h3>Resume Analyzer (RAG)</h3>
-    <p>AI-powered system that analyzes resumes using Retrieval-Augmented Generation.</p>
-    <a href="https://github.com/honey-svg/rag" target="_blank" class="btn">View Project</a>
+  <!-- EazyTask -->
+  <div class="project-card">
+    <h3>EazyTask</h3>
+    <p>
+      A modern project management application designed to help teams collaborate,
+      track tasks, and monitor project velocity in real-time.
+    </p>
+    <h4>Features:</h4>
+    <ul>
+      <li>Secure JWT-based authentication (Admins vs Members)</li>
+      <li>Interactive Kanban boards with drag-and-drop</li>
+      <li>Real-time metrics and velocity tracking</li>
+      <li>Premium UI/UX with Framer Motion transitions</li>
+    </ul>
+    <h4>Technologies Used:</h4>
+    <p>React (Vite), Node.js, Express.js, MongoDB (Mongoose ORM)</p>
+    <a href="https://github.com/your-username/eazytask" target="_blank" class="btn">GitHub</a>
+    <a href="https://your-live-demo-link.com" target="_blank" class="btn secondary">Live Demo</a>
   </div>
 
-  <div class="project">
-    <h3>Calculator Project</h3>
-    <p>A simple yet functional calculator built with HTML, CSS, and JavaScript.</p>
-    <a href="https://github.com/honey-svg/calculator-project" target="_blank" class="btn">View Project</a>
+  <!-- AI App Generator -->
+  <div class="project-card">
+    <h3>AI App Generator</h3>
+    <p>
+      A metadata-driven application runtime that converts JSON configuration into
+      a working application with dynamic UI, APIs, and workflows.
+    </p>
+    <h4>Features:</h4>
+    <ul>
+      <li>Dynamic rendering of forms, dashboards, and tables</li>
+      <li>Graceful handling of broken/missing configs</li>
+      <li>Reusable and extensible component architecture</li>
+      <li>Reliable performance under ambiguity</li>
+    </ul>
+    <h4>Technologies Used:</h4>
+    <p>Next.js, React, TypeScript, TailwindCSS</p>
+    <a href="https://github.com/your-username/ai-app-generator" target="_blank" class="btn">GitHub</a>
+    <a href="https://your-live-demo-link.com" target="_blank" class="btn secondary">Live Demo</a>
   </div>
 </section>
 
-<section id="skills">
+<!-- Skills -->
+<section id="skills" class="reveal bottom">
   <h2>🛠️ Skills</h2>
-  <p>Python | AI | LangChain | Cloud (AWS) | Git | SQL</p>
+  <div class="skills-grid">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React.js</span>
+    <span>Java</span>
+    <span>Python</span>
+    <span>GitHub</span>
+    <span>MySQL</span>
+    <span>Vercel</span>
+  </div>
 </section>
 
-<section id="contact">
+<!-- Contact -->
+<section id="contact" class="reveal left">
   <h2>📬 Contact</h2>
-  <p>Email: aditi.2226cse1126@gmail.com</p>
+  <p>Email: <a href="mailto:aditi.2226cse1126@gmail.com">aditi.2226cse1126@gmail.com</a></p>
   <p>
-    <a href="https://github.com/honey-svg">GitHub</a> |
-    <a href="https://www.linkedin.com/in/aditi-srivastava-83a522257/">LinkedIn</a>
+    <a href="https://github.com/honey-svg" target="_blank">GitHub</a> |
+    <a href="https://www.linkedin.com/in/aditi-srivastava-83a522257/" target="_blank">LinkedIn</a>
   </p>
+  <p><a href="resume.pdf" class="btn">Download Resume</a></p>
 </section>
 
-<footer>
-  <p>© 2026 Aditi Srivastava</p>
+<!-- Footer -->
+<footer class="reveal fade">
+  <p>© 2026 Aditi Srivastava | Built with ❤️ in VS Code</p>
 </footer>
+
+<!-- Scroll Reveal Script -->
+<script>
+  function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+    for (let i = 0; i < reveals.length; i++) {
+      const windowHeight = window.innerHeight;
+      const elementTop = reveals[i].getBoundingClientRect().top;
+      const elementVisible = 100;
+
+      if (elementTop < windowHeight - elementVisible) {
+        reveals[i].classList.add("active");
+      } else {
+        reveals[i].classList.remove("active");
+      }
+    }
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+</script>
 
 </body>
 </html>
