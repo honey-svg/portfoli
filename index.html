@@ -1,159 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aditi Srivastava | Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Link to external CSS -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-<!-- Hero Banner -->
-<section class="hero reveal fade">
-  <div class="hero-content">
-    <h1>Hi, I'm <span>Aditi Srivastava</span></h1>
-    <p>Frontend & Full‑Stack Web Developer</p>
-    <div class="hero-buttons">
-      <a href="#projects" class="btn">View My Projects</a>
-      <a href="resume.pdf" class="btn secondary">Download Resume</a>
-    </div>
-  </div>
-</section>
+  <!-- Particle Background -->
+  <div class="particles"></div>
 
-<!-- Header -->
-<header class="reveal fade">
-  <h1>Aditi Srivastava 👩‍💻</h1>
-  <p>Frontend & Full‑Stack Web Developer</p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>Aditi Srivastava 💻</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<!-- About Me -->
-<section class="about reveal left" id="about">
-  <h2>📌 About Me</h2>
-  <p>
-    I'm <strong>Aditi Srivastava</strong>, a passionate Web Developer focused on
-    creating responsive, visually appealing, and user‑friendly applications.
-    I enjoy turning ideas into interactive digital experiences that solve
-    real‑world problems.
-  </p>
-  <p>
-    Skilled in <strong>HTML, CSS, JavaScript, React.js, Java, Python, GitHub,
-    MySQL, and Vercel</strong>, I continuously explore modern web technologies
-    to build efficient and recruiter‑friendly projects.
-  </p>
-  <p>
-    I am currently seeking opportunities to grow as a developer and contribute
-    to innovative projects where I can apply my skills and creativity.
-  </p>
-</section>
+  <!-- Hero Section -->
+  <main>
+    <section id="hero">
+      <h2>Hi, I'm <span style="color:#38bdf8;">Aditi Srivastava</span></h2>
+      <p>Frontend & Full‑Stack Web Developer</p>
+      <div class="buttons">
+        <a href="#projects" class="btn">View My Projects</a>
+        <a href="resume.pdf" class="btn">Download Resume</a>
+      </div>
+    </section>
 
-<!-- Projects -->
-<section id="projects" class="reveal right">
-  <h2>🚀 Projects</h2>
+    <!-- About Section -->
+    <section id="about">
+      <h2>📌 About Me</h2>
+      <p>
+        I'm <strong>Aditi Srivastava</strong>, a passionate Web Developer focused on creating responsive,
+        visually appealing, and user‑friendly applications. I enjoy turning ideas into interactive digital
+        experiences that solve real‑world problems.
+      </p>
+      <p>
+        Skilled in <strong>HTML, CSS, JavaScript, React.js, Java, Python, GitHub, MySQL, and Vercel</strong>,
+        I continuously explore web technologies to build efficient and recruiter‑friendly projects.
+      </p>
+      <p>
+        Currently seeking opportunities to grow as a developer and contribute to innovative projects where I can
+        apply my skills and creativity.
+      </p>
+    </section>
 
-  <!-- EazyTask -->
-  <div class="project-card">
-    <h3>EazyTask</h3>
-    <p>
-      A modern project management application designed to help teams collaborate,
-      track tasks, and monitor project velocity in real-time.
-    </p>
-    <h4>Features:</h4>
-    <ul>
-      <li>Secure JWT-based authentication (Admins vs Members)</li>
-      <li>Interactive Kanban boards with drag-and-drop</li>
-      <li>Real-time metrics and velocity tracking</li>
-      <li>Premium UI/UX with Framer Motion transitions</li>
-    </ul>
-    <h4>Technologies Used:</h4>
-    <p>React (Vite), Node.js, Express.js, MongoDB (Mongoose ORM)</p>
-    <a href="https://github.com/honey-svg/eazytask" target="_blank" class="btn">GitHub</a>
-    <a href="https://eazytask-app.up.railway.app/" target="_blank" class="btn secondary">Live Demo</a>
-  <div class="credentials">
-  <p><strong>Admin:</strong> rohan@eazytask.com / password123</p>
-  <p><strong>Member:</strong> priya@eazytask.com / password123</p>
-</div>
-</div>
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>🚀 Projects</h2>
 
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h3>EazyTask</h3>
+        <p>
+          A task management web app with authentication and CRUD features.
+        </p>
+        <h4>Features:</h4>
+        <ul>
+          <li>✔️ Task creation, editing, and deletion</li>
+          <li>✔️ Role‑based access (Admin & Member)</li>
+          <li>✔️ Real‑time updates and secure login</li>
+        </ul>
+        <h4>Technologies Used:</h4>
+        <p>React (Vite), Node.js, Express.js, MongoDB (Mongoose ORM)</p>
+        <div class="buttons">
+          <a href="https://github.com/honey-svg/EazyTask" class="btn">GitHub</a>
+          <a href="#" class="btn">Live Demo</a>
+        </div>
+        <p><strong>Admin:</strong> rohan@eazytask.com / password123<br>
+           <strong>Member:</strong> priya@eazytask.com / password123</p>
+      </div>
 
-  <!-- AI App Generator -->
-  <div class="project-card">
-    <h3>AI App Generator</h3>
-    <p>
-      A metadata-driven application runtime that converts JSON configuration into
-      a working application with dynamic UI, APIs, and workflows.
-    </p>
-    <h4>Features:</h4>
-    <ul>
-      <li>Dynamic rendering of forms, dashboards, and tables</li>
-      <li>Graceful handling of broken/missing configs</li>
-      <li>Reusable and extensible component architecture</li>
-      <li>Reliable performance under ambiguity</li>
-    </ul>
-    <h4>Technologies Used:</h4>
-    <p>Next.js, React, TypeScript, TailwindCSS</p>
-    <a href="https://github.com/honey-svg/ai-app-generator-v2" target="_blank" class="btn">GitHub</a>
-    <a href="https://ai-app-generator-v2-1pmq.vercel.app/" target="_blank" class="btn secondary">Live Demo</a>
-  </div>
-</section>
+      <!-- Project 2 -->
+      <div class="project-card">
+        <h3>AI App Generator</h3>
+        <p>
+          A metadata‑driven application runtime that converts JSON configuration into a working application with dynamic UI, APIs, and workflows.
+        </p>
+        <h4>Features:</h4>
+        <ul>
+          <li>✔️ Dynamic rendering of forms, dashboards, and tables</li>
+          <li>✔️ Graceful handling of broken/missing configs</li>
+          <li>✔️ Reusable and extensible component architecture</li>
+          <li>✔️ Reliable performance under ambiguity</li>
+        </ul>
+        <h4>Technologies Used:</h4>
+        <p>Next.js, React, TypeScript, TailwindCSS</p>
+        <div class="buttons">
+          <a href="https://github.com/honey-svg/AI-App-Generator" class="btn">GitHub</a>
+          <a href="#" class="btn">Live Demo</a>
+        </div>
+      </div>
+    </section>
 
-<!-- Skills -->
-<section id="skills" class="reveal bottom">
-  <h2>🛠️ Skills</h2>
-  <div class="skills-grid">
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>JavaScript</span>
-    <span>React.js</span>
-    <span>Java</span>
-    <span>Python</span>
-    <span>GitHub</span>
-    <span>MySQL</span>
-    <span>Vercel</span>
-  </div>
-</section>
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>🧠 Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-box">HTML</span>
+        <span class="skill-box">CSS</span>
+        <span class="skill-box">JavaScript</span>
+        <span class="skill-box">React.js</span>
+        <span class="skill-box">Python</span>
+        <span class="skill-box">FastAPI</span>
+        <span class="skill-box">MySQL</span>
+        <span class="skill-box">Git & GitHub</span>
+        <span class="skill-box">AWS</span>
+        <span class="skill-box">Vercel</span>
+      </div>
+    </section>
 
-<!-- Contact -->
-<section id="contact" class="reveal left">
-  <h2>📬 Contact</h2>
-  <p>Email: <a href="mailto:aditi.2226cse1126@gmail.com">aditi.2226cse1126@gmail.com</a></p>
-  <p>
-    <a href="https://github.com/honey-svg" target="_blank">GitHub</a> |
-    <a href="https://www.linkedin.com/in/aditi-srivastava-83a522257/" target="_blank">LinkedIn</a>
-  </p>
-  <p><a href="resume.pdf" class="btn">Download Resume</a></p>
-</section>
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>📬 Contact</h2>
+      <p>Email: <strong>aditi.2226cse1126@gmail.com</strong></p>
+      <p>
+        <a href="https://github.com/honey-svg" class="btn">GitHub</a>
+        <a href="https://linkedin.com/in/aditi-srivastava" class="btn">LinkedIn</a>
+      </p>
+    </section>
+  </main>
 
-<!-- Footer -->
-<footer class="reveal fade">
-  <p>© 2026 Aditi Srivastava | Built with ❤️ in VS Code</p>
-</footer>
-
-<!-- Scroll Reveal Script -->
-<script>
-  function revealOnScroll() {
-    const reveals = document.querySelectorAll(".reveal");
-    for (let i = 0; i < reveals.length; i++) {
-      const windowHeight = window.innerHeight;
-      const elementTop = reveals[i].getBoundingClientRect().top;
-      const elementVisible = 100;
-
-      if (elementTop < windowHeight - elementVisible) {
-        reveals[i].classList.add("active");
-      } else {
-        reveals[i].classList.remove("active");
-      }
-    }
-  }
-
-  window.addEventListener("scroll", revealOnScroll);
-</script>
-
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Aditi Srivastava | Built with 💙 and creativity</p>
+  </footer>
 </body>
 </html>
